@@ -1,6 +1,6 @@
+
 using System;
-// version 1.0.0
-using System;
+Console.WriteLine("Калькулятор v2.0-FINAL");
 
 class App
 {
