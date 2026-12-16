@@ -2,7 +2,7 @@
 using System;
 Console.WriteLine("Калькулятор v2.0-FINAL");
 
-class App
+class App 1
 {
     static void Main()
     {
